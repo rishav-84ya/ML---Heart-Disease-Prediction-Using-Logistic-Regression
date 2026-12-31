@@ -1,19 +1,32 @@
-<div align="center">
+![Animated illustration of Heart risk study](docs/project-motion.svg)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:087F35&height=220&section=header&text=Heart%20Disease%20Prediction&fontSize=38&fontColor=FFFFFF&animation=fadeIn" alt="Heart Disease Prediction"/>
+# Framingham logistic regression study
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Machine%20learning;Logistic%20regression;Educational%20project" alt="Machine learning | Logistic regression | Educational project"/>
+This educational notebook uses six variables to explore the TenYearCHD label in 4,240 source records. It examines age, the recorded sex indicator, cigarettes per day, total cholesterol, systolic blood pressure and glucose.
 
-| **Machine learning** | **Logistic regression** | **Educational project** |
-| :---: | :---: | :---: |
-| ![Project](https://img.shields.io/badge/PROJECT-000000?style=for-the-badge&labelColor=087F35) | ![Code](https://img.shields.io/badge/SOURCE-000000?style=for-the-badge&logo=github) | ![Lab](https://img.shields.io/badge/RISHAV-LAB-087F35?style=for-the-badge) |
+**[Open the notebook on GitHub](ML%20-%20Heart%20Disease%20Prediction%20Using%20Logistic%20Regression/project.ipynb)**
 
-</div>
+## Reproduce the experiment
+
+Use the included framingham.csv in the same directory as the notebook.
+
+From the repository root, run these commands in a fresh Python 3.12 environment.
+
+```sh
+python -m pip install jupyterlab numpy matplotlib seaborn scikit-learn pandas
+python -m jupyter lab "ML - Heart Disease Prediction Using Logistic Regression/project.ipynb"
+```
+
+Select the environment’s kernel and run the cells in order. The working directory should be the notebook’s folder.
+
+## Reading the result
+
+After removing incomplete rows, the notebook splits by class and fits the scaler on training data only. Read the class breakdown and confusion matrix alongside accuracy. Complete-case selection may bias the sample. This exercise has no clinical validation and must not guide patient care.
 
 ---
 
-# Heart Disease Prediction
-
-Machine learning · Logistic regression · Educational project
-
-[Browse project files](https://github.com/rishav-84ya/ML---Heart-Disease-Prediction-Using-Logistic-Regression/tree/main).
+<p align="center">
+  <a href="https://github.com/rishav-84ya"><img src="https://raw.githubusercontent.com/rishav-84ya/rishav-84ya/main/art/rishav.png" width="54" height="54" alt="Rishav Chaurasiya pixel portrait"></a><br>
+  <strong>Rishav Chaurasiya</strong><br>
+  <a href="https://github.com/rishav-84ya">GitHub profile · @rishav-84ya</a> &nbsp; · &nbsp; <a href="https://github.com/rishav-84ya/ML---Heart-Disease-Prediction-Using-Logistic-Regression">Repository</a> &nbsp; · &nbsp; <a href="https://github.com/rishav-84ya?tab=repositories">All projects</a>
+</p>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="232" viewBox="0 0 1060 232" role="img" aria-label="Heart risk study — Framingham and Logistic regression">
+<style>
+@keyframes blink{50%{opacity:.32}} @keyframes slide{50%{transform:translate(178px,36px)}} @keyframes wave{50%{transform:scaleY(.58)}} @keyframes sweep{to{transform:translateX(430px)}}
+@media(prefers-reduced-motion:no-preference){.glow{animation:blink 2.8s ease-in-out infinite}.scan{animation:slide 5s ease-in-out infinite}.bar{transform-origin:bottom;transform-box:fill-box;animation:wave 4s ease-in-out infinite}.light{animation:sweep 4s ease-in-out infinite alternate}}
+</style>
+<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26V0H26" fill="none" stroke="#ff8596" opacity=".13"/></pattern><linearGradient id="bg"><stop stop-color="#070d1d"/><stop offset="1" stop-color="#122747"/></linearGradient></defs>
+<rect width="1060" height="232" rx="18" fill="url(#bg)"/><path d="M710 0H1040Q1060 0 1060 20V212Q1060 232 1040 232H590Z" fill="url(#grid)"/>
+<g font-family="monospace" fill="#ff8596"><rect x="45" y="35" width="13" height="13" class="glow"/><text x="74" y="48" font-size="18" letter-spacing="3">CLASSIFICATION</text>
+<text x="41" y="120" font-family="Arial,sans-serif" font-weight="bold" font-size="61" letter-spacing="-2" fill="#f6faff">Heart risk study</text>
+<text x="45" y="165" font-size="21" fill="#c8d6ec">Framingham  /  Logistic regression</text>
+<rect x="46" y="199" width="500" height="3" opacity=".21"/><rect x="46" y="198" width="70" height="5" class="light"/></g>
+<g transform="translate(659 5)"><polyline points="20,116 93,116 117,85 141,140 177,24 207,192 239,102 255,116 355,116" fill="none" stroke="#ff8596" stroke-width="5" stroke-linejoin="round"/><circle cx="93" cy="116" r="12" fill="#ff8596" opacity=".11"/><circle class="glow" style="animation-delay:-0.00s" cx="93" cy="116" r="5" fill="#ff8596"/><circle cx="177" cy="24" r="12" fill="#ff8596" opacity=".11"/><circle class="glow" style="animation-delay:-0.23s" cx="177" cy="24" r="5" fill="#ff8596"/><circle cx="255" cy="116" r="12" fill="#ff8596" opacity=".11"/><circle class="glow" style="animation-delay:-0.46s" cx="255" cy="116" r="5" fill="#ff8596"/></g></svg>
